@@ -6,4 +6,4 @@ const Ex2 = (props) => {
   )
 }
 
-export default Ex2
+export default Ex2;
